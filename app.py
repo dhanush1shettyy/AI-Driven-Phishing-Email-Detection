@@ -29,17 +29,17 @@ st.sidebar.title("📌 Project Information")
 st.sidebar.write("""
 **Project:** AI Driven Phishing Email Detection
 
-**Algorithm:** Logistic Regression
+**Algorithm:** Random Forest
 
 **Feature Extraction:** TF-IDF
 
 **Dataset:** SMS Spam Collection
 
-**Accuracy:** 94.89%
+**Best Accuracy:** 97.76%
 """)
 
 # ---------------- Main Title ----------------
-st.title("📧 AI Driven Phishing Email Detection")
+st.title("📧 AI-Driven Phishing Email Detection Using NLP")
 
 st.write("Detect whether an email/message is **Safe** or **Phishing (Spam)** using Machine Learning.")
 
@@ -77,3 +77,4 @@ if st.button("🔍 Predict"):
             st.success("✅ Safe Message")
 
         st.info(f"Confidence : {confidence:.2f}%")
+        st.progress(confidence / 100)
